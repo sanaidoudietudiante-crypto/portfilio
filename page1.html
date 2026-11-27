@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+</head>
+<body>
+    <style>
+        body{
+            background-image:url(flower.jpg) ;
+            background-repeat:no-repeat ;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            margin: 0;
+            min-height: 100vh;
+            
+        }
+        h1{
+            font-style: italic;
+            color: rgb(17, 18, 18);
+            text-align: center;
+            animation: bb 0.7 1;
+        }
+        .cursor {
+            animation: blink 0.7s infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+        .next {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+
+            background-color:#C5B9FF;
+            color: white;
+            text-decoration: none;
+
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 25px;
+            transition: 0.3s;
+        }
+        .menu {
+            width: 450px;
+            margin: 40px auto;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .menu a {
+            display: block;
+            padding: 25px;
+            text-align: center;
+            text-decoration: none;
+            color: #C5B9FF;/*#4c820a;/*#a5ea51;*/
+            font-size: 20px;
+            border-bottom: 1px solid #eee;
+            transition: 0.3s;
+        }
+
+        .menu a:last-child {
+            border-bottom: none;
+        }
+
+        .menu a:hover {
+            background-color:rgb(241, 189, 224);
+            color: #fff;
+        }
+
+        .next:hover {
+            background-color: rgb(245, 244, 242);
+            transform: translateY(-50%) scale(1.2);
+        }
+        footer {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background-color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            color: black;
+            font-size: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        #al{
+            position: fixed;
+            bottom: 15px;
+            left: 15px;
+            background-color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            color: black;
+            font-size: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            animation: REFRECHE 0.7 1;
+        }
+        #al:visited{
+            color: antiquewhite;
+        }
+        
+    </style>
+
+    <h1><span id="text" style="font-size: 100px; color:#e2c3ef;" ></span><span class="cursor" style="font-size: 100px; color: #f8c8dc;">|</span></h1>
+    <a href="my.html" class="next">&gt;</a>
+    <div class="menu">
+    <a href="my.html">♙ About Me</a>
+    <a href="competences_pastel.html">My Studies</a>
+    <a href="index.html">My Work</a>
+    <a href="contact_pink_lilac.html"> ✉ contact me</a>
+    </div>
+
+
+
+    <footer>
+        © <span id="anne"></span> SANA IDOUDI
+        <a id="al" href="https://www.linkedin.com/in/sana-idoudi-778656448/" style="font-style: oblique;">My LinkedIn link</a>
+    </footer>
+
+
+
+    <script>
+        let text = "Welcome to my website!";
+        let i = 0;
+
+        function typing() {
+            if (i < text.length) {
+                document.getElementById("text").innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typing, 100);
+            }
+        }
+
+        typing();
+        document.getElementById("anne").innerHTML=new Date().getFullYear() 
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <style>
+    .accueil {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+.accueil {
+    position: absolute;
+    left: 30px;
+    top: 10px; 
+     text-decoration: none; font-weight: bold;
+  background: var(--paper); padding: 11px 20px; border-radius: 12px;
+  box-shadow: 0 4px 12px #52636a25;
+  color: #9b78b5;
+}
+  </style>
+<header>
+  
+  <h1>Contactez-moi</h1>
+  <a href="page1.html" class="accueil">⌂ Accueil</a>
+  <nav>
+    
+    
+    
+  </nav>
+</header>
+<main>
+  <h2>Envoyez-moi un message</h2>
+  <p>Vous pouvez utiliser le formulaire ci-dessous pour me contacter.</p>
+  <form id="contact-form">
+    <label>Nom
+      <input type="text" id="nom" name="nom" required minlength="2" placeholder="Votre nom">
+    </label>
+    <label>Prénom
+      <input type="text" id="prenom" name="prenom" required minlength="2" placeholder="Votre prénom">
+    </label>
+    <label>Email
+      <input type="email" id="email" name="email" required placeholder="exemple@email.com">
+    </label>
+    <label>Objet
+      <input type="text" id="objet" name="objet" required placeholder="Objet du message">
+    </label>
+    <label>Message
+      <textarea id="message" name="message" required minlength="10" placeholder="Écrivez votre message..."></textarea>
+    </label>
+    <button type="submit">Envoyer</button>
+    <p id="form-message" role="status"></p>
+  </form>
+
+  <section class="section">
+    <h2>Mes coordonnées</h2>
+    <div class="info-card">
+      <p><strong>Ville :</strong> Mahdia, Tunisie</p>
+      <p><strong>Email :</strong> <a href="mailto:VOTRE-EMAIL@example.com" class="h">sana.idoudi.etudiante@gmail.com</a></p>
+      <p><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/sana-idoudi-778656448/" target="_blank" rel="noopener" class="h">Sana Idoudi LinkedIn</a></p>
+      <p><strong>GitHub :</strong> <a href="https://github.com/" target="_blank" rel="noopener" class="h">Ajouter mon profil GitHub</a></p>
+      <p><strong>Instagram :</strong><a href="https://www.instagram.com/sana._.idoudi/" target="_blank" rel="noopener" class="h">Insta de sana</a></p>
+      <p><strong>Facebook :</strong><a href="https://www.facebook.com/sana.idoudi.54" target="_blank" rel="noopener" class="h">Facebook de sana</a></p>
+      <p><strong>Universite :</strong><a href="https://isima.rnu.tn/fr" target="_blank" rel="noopener" class="h">ISIMA</a></p>
+      <p><a href="https://www.openstreetmap.org/search?query=Mahdia%2C%20Tunisie" target="_blank" rel="noopener" class="h">Voir Mahdia sur OpenStreetMap</a></p>
+    </div>
+  </section>
+</main>
+<footer>Mon Travail · Portfolio personnel</footer>
+<script>
+document.getElementById("contact-form").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const nom = document.getElementById("nom").value.trim();
+  const prenom = document.getElementById("prenom").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const objet = document.getElementById("objet").value.trim();
+  const message = document.getElementById("message").value.trim();
+  const resultat = document.getElementById("form-message");
+
+  if (!nom || !prenom || !email || !objet || message.length < 10) {
+    resultat.textContent = "Veuillez remplir tous les champs correctement (message : 10 caractères minimum).";
+    resultat.style.color = "#b33b3b";
+    return;
+  }
+
+  resultat.textContent = "Formulaire vérifié ! Pour recevoir réellement les messages, il faut connecter ce formulaire à un service ou à un serveur.";
+  resultat.style.color = "#287c54";
+});
+</script>
+<style>
+  .h:visited{
+    color: #a47abd;
+  }
+</style>
+<style>
+
+/* Palette baby pink et lilas — background original conservé */
+h1, h2 { color: #b58bd3; }
+h3 { color: #a56f9b; }
+nav a {
+  color: #9b78b5;
+  border: 1px solid #d9c9f0;
+  transition: background-color .25s ease, color .25s ease;
+}
+nav a:hover { background: #fce4ef; color: #765b8d; }
+.info-card {
+  background: #fff1f7;
+  border: 1px solid #f0c8dc;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 5px 16px #bda4df26;
+}
+form input, form textarea {
+  border: 1px solid #d9c9f0;
+  background: #fffafd;
+  color: #765b8d;
+}
+form input:focus, form textarea:focus {
+  outline: 2px solid #eeb5d0;
+  border-color: #bda4df;
+}
+label { color: #8c6ba8; }
+button {
+  background: #bda4df;
+  color: white;
+  transition: background-color .25s ease, transform .25s ease;
+}
+button:hover { background: #eeb5d0; }
+.info-card a.h, .h:visited { color: #a47abd; }
+.accueil { color: #9b78b5; border: 1px solid #f0bfd7; }
+.next, .next2 {
+  background-color: #bda4df;
+  transition: background-color .25s ease, transform .25s ease;
+}
+.next:hover, .next2:hover { background-color: #f0bfd7; }
+footer { color: #8c6ba8; }
+
+</style>
+</body>
+</html>

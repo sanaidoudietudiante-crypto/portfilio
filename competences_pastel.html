@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes compétences </title>
+  <link rel="stylesheet" href="style_pink_lilac.css">
+</head>
+<style>
+  .accueil {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+.accueil {
+    position: absolute;
+    left: 30px;
+    top: 10px; 
+     text-decoration: none; font-weight: bold;
+  background: var(--paper); padding: 11px 20px; border-radius: 12px;
+  box-shadow: 0 4px 12px #52636a25;
+  color: #9b78b5;
+}
+
+/* Palette douce : baby pink et lilas.
+   Le background général de la page reste inchangé. */
+:root {
+  --baby-pink: #f8d5e5;
+  --baby-pink-strong: #eeb5d0;
+  --lilac: #d9c9f0;
+  --lilac-strong: #bda4df;
+  --pastel-text: #765b8d;
+}
+
+h1, h2 {
+  color: var(--pastel-text);
+}
+
+h3 {
+  color: #a56f9b;
+}
+
+nav a {
+  color: #8c6ba8;
+  border-color: var(--lilac);
+  transition: background-color .25s ease, color .25s ease;
+}
+
+nav a:hover {
+  background: var(--baby-pink);
+  color: #765b8d;
+}
+
+.tile {
+  border: 1px solid var(--lilac);
+  box-shadow: 0 5px 16px #bda4df26;
+}
+
+.tile:nth-child(odd) {
+  background-color: #fff3f8;
+}
+
+.tile:nth-child(even) {
+  background-color: #f7f2ff;
+}
+
+.tag {
+  background-color: var(--baby-pink);
+  color: #805f88;
+  border: 1px solid #f0bfd7;
+}
+
+.tag:nth-of-type(even) {
+  background-color: var(--lilac);
+  border-color: #cbb8e8;
+}
+
+.level {
+  color: #9a7da9;
+}
+
+.accueil {
+  color: #9b78b5;
+  border: 1px solid var(--baby-pink-strong);
+}
+
+.next, .next2 {
+  background-color: var(--lilac-strong);
+  color: white;
+  transition: background-color .25s ease, transform .25s ease;
+}
+
+.next:hover, .next2:hover {
+  background-color: var(--baby-pink-strong);
+}
+
+footer {
+  color: #8c6ba8;
+}
+</style>
+<body>
+  <a href="index.html" class="next">&gt;</a>
+  <a href="my.html" class="next2">&lt;</a>
+<header>
+  <h1>Mes compétences</h1>
+  <a href="page1.html" class="accueil">⌂ Accueil</a>
+  <nav>
+    
+    <a href="competences_pastel.html">Compétences</a>
+    <a href="realisations_pink_lilac.html">Réalisations</a>
+    
+  </nav>
+</header>
+<main >
+  <section class="section">
+    <h2>Compétences techniques</h2>
+    <p>Voici les outils et langages que j’étudie et que j’utilise dans mes exercices et projets universitaires.</p>
+    <div class="skills-grid">
+      <article class="tile"><h3>Développement web</h3>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        <p class="level">Niveau : débutant – en apprentissage</p></article>
+      <article class="tile"><h3>Programmation</h3>
+        <span class="tag">Python</span><span class="tag">Langage C</span><span class="tag">Java</span>
+        <p class="level">Niveau : notions universitaires – en progression</p></article>
+      <article class="tile"><h3>Bases de données</h3>
+        <span class="tag">SQL</span><span class="tag">PL/SQL</span>
+        <p class="level">Niveau : notions de base</p></article>
+      <article class="tile"><h3>Outils</h3>
+        <span class="tag">Visual Studio Code</span><span class="tag">Microsoft Office</span>
+        <p class="level">Niveau : utilisation régulière / notions de base</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Compétences transversales</h2>
+    <div class="skills-grid">
+      <article class="tile"><h3>Organisation</h3><p>Planifier mon travail et respecter les délais.</p></article>
+      <article class="tile"><h3>Travail en équipe</h3><p>Échanger des idées et participer aux travaux de groupe.</p></article>
+      <article class="tile"><h3>Autonomie</h3><p>Rechercher des solutions et apprendre de nouvelles notions.</p></article>
+      <article class="tile"><h3>Communication</h3><p>Présenter mes idées et écouter les autres.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Mon parcours</h2>
+    <ul>
+      <li><strong>2026 – Aujourd’hui :</strong> Études universitaires en informatique à l’ISIMA.</li>
+      <li><strong>Avant 2026 :</strong> Baccalauréat – section Informatique.</li>
+      <li><strong>Actuellement :</strong> Apprentissage et pratique de HTML, CSS, JavaScript, Python, C et bases de données.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Langues</h2>
+    <span class="tag">Arabe : langue maternelle</span>
+    <span class="tag">Anglais</span><span class="tag">Français</span><span class="tag">Allemand : débutant</span>
+  </section>
+
+  <section class="section">
+    <h2>Centres d’intérêt</h2>
+    <span class="tag">Technologie</span><span class="tag">Informatique</span>
+    <span class="tag">Apprentissage des langues</span><span class="tag">Musique</span>
+    <span class="tag">Marche</span><span class="tag">Tennis</span>
+  </section>
+</main>
+
+<footer>Mon Travail · Portfolio personnel</footer>
+</body>
+</html>

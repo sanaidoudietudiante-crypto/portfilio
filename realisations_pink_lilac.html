@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes réalisations </title>
+  <link rel="stylesheet" href="style_pink_lilac.css">
+</head>
+<style>
+  .accueil {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+.accueil {
+    position: absolute;
+    left: 30px;
+    top: 10px; 
+     text-decoration: none; font-weight: bold;
+  background: var(--paper); padding: 11px 20px; border-radius: 12px;
+  box-shadow: 0 4px 12px #52636a25;
+  color: #9b78b5;
+}
+
+/* Palette baby pink et lilas — background original conservé */
+h1, h2 {
+  color: #b58bd3;
+}
+
+h3 {
+  color: #a56f9b;
+}
+
+nav a {
+  color: #9b78b5;
+  border: 1px solid #d9c9f0;
+  transition: background-color .25s ease, color .25s ease;
+}
+
+nav a:hover {
+  background: #fce4ef;
+  color: #765b8d;
+}
+
+.project {
+  background: #fff1f7;
+  border: 1px solid #f0c8dc;
+  box-shadow: 0 5px 16px #bda4df26;
+}
+
+.project:nth-child(even) {
+  background: #f7f2ff;
+  border-color: #d9c9f0;
+}
+
+.tag {
+  background: #f8d5e5;
+  color: #805f88;
+  border: 1px solid #f0bfd7;
+}
+
+.project:nth-child(even) .tag {
+  background: #d9c9f0;
+  border-color: #cbb8e8;
+}
+
+.project-placeholder {
+  background: linear-gradient(135deg, #f8d5e5, #d9c9f0);
+  color: #765b8d;
+}
+
+.project-placeholder img {
+  border-radius: 10px;
+}
+
+.accueil {
+  color: #9b78b5;
+  border: 1px solid #f0bfd7;
+}
+
+.next, .next2 {
+  background-color: #bda4df;
+  transition: background-color .25s ease, transform .25s ease;
+}
+
+.next:hover, .next2:hover {
+  background-color: #f0bfd7;
+}
+
+footer {
+  color: #8c6ba8;
+}
+
+</style>
+<body>
+  <a href="index.html" class="next">&gt;</a>
+  <a href="my.html" class="next2">&lt;</a>
+<header>
+  <h1>Mes réalisations</h1>
+  <a href="page1.html" class="accueil">⌂ Accueil</a>
+  <nav>
+    
+    <a href="competences_pastel.html">Compétences</a>
+    <a href="realisations_pink_lilac.html">Réalisations</a>
+    
+  </nav>
+</header>
+<main>
+  <h2>Mes projets</h2>
+  <p>Quelques travaux personnels et exercices réalisés pendant mon apprentissage de l’informatique.</p>
+  <div class="projects-grid">
+    <article class="project">
+      <div class="project-placeholder"><img src="image_portf.png" alt=""></div>
+      <h3>1. Mon portfolio personnel</h3>
+      <p>Création d’un site web personnel pour présenter mon parcours, mes compétences et mes projets.</p>
+      <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+      <p><strong>Date :</strong> 2026</p>
+      <p><em>Projet personnel – en cours d’amélioration.</em></p>
+    </article>
+    <article class="project">
+      <div class="project-placeholder"><img src="image_python.png" alt=""></div>
+      <h3>2. Exercices Python</h3>
+      <p>Résolution d’exercices sur les listes, les dictionnaires, les fonctions et le traitement des données.</p>
+      <span class="tag">Python</span>
+      <p><strong>Date :</strong> 2026</p>
+      <p><em>Travaux pratiques universitaires.</em></p>
+    </article>
+    <article class="project">
+      <div class="project-placeholder"><img src="image_c.png" alt=""></div>
+      <h3>3. Manipulation des tableaux</h3>
+      <p>Programme qui manipule un tableau, affiche ses éléments et inverse leur ordre sans tableau auxiliaire.</p>
+      <span class="tag">Langage C</span>
+      <p><strong>Date :</strong> 2026</p>
+      <p><em>Exercice de programmation.</em></p>
+    </article>
+    <article class="project">
+      <div class="project-placeholder"><img src="image_page_web.png" alt=""></div>
+      <h3>4. Page web interactive</h3>
+      <p>Conception d’une interface avec un titre, des blocs de navigation et une mise en page adaptée aux écrans.</p>
+      <span class="tag">HTML</span><span class="tag">CSS</span>
+      <p><strong>Date :</strong> 2026</p>
+      <p><em>Projet d’apprentissage front-end.</em></p>
+    </article>
+  </div>
+
+</main>
+<footer>Mon Travail · Portfolio personnel</footer>
+</body>
+</html>
