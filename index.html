@@ -8,7 +8,6 @@
 
 </head>
 <style>
-/* GENERAL */
 * {
     margin: 0;
     padding: 0;
@@ -95,18 +94,7 @@ body {
 }
 
 
-/* LOGO EN HAUT A GAUCHE */
-.logo {
-    position: absolute;
 
-    top: 20px;
-    left: 20px;
-
-    width: 70px;
-    height: 70px;
-
-    /* espace réservé au symbole */
-}
 
 
 /* TITRE */
@@ -206,7 +194,25 @@ body {
         font-size: 16px;
         line-height: 1.6;
     }
+}
+        
 
+.accueil {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+.accueil {
+    position: absolute;
+    left: 30px;
+    top: 10px; 
+    text-decoration: none; font-weight: bold;
+    background: #fff; padding: 11px 20px; border-radius: 12px;
+    box-shadow: 0 4px 12px #52636a25;
+    color: #98d6eed6;
+    }
     .photo-row {
     display: flex;
     justify-content: space-around;
@@ -242,10 +248,10 @@ body {
 <body>
     
     <nav class="menu">
-        <a href="page1.html" class="active">♥ Accueil</a>
-        <a href="apropos.html">♡ À propos</a>
+        <a href="realisations.html" class="active">♡ Realisations</a>
+        <a href="competences.html">♡ Competences</a>
         <a href="projets.html">♡ Projets</a>
-        <a href="contact.html">♡ Contact</a>
+        <a href="contact.html">♥ Contact</a>
     </nav>
 
     <div class="presentation-box">
