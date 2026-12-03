@@ -8,7 +8,40 @@
 
 </head>
 <style>
-/* GENERAL */
+.liste {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.liste a {
+    text-decoration: none;
+    color: #b99aff;
+    background: white;
+    border: 1px solid #d9c7ff;
+    border-radius: 20px;
+    padding: 17px 28px;
+    min-width: 195px;
+    text-align: center;
+    font-family: cursive;
+    font-size: 25px;
+    box-shadow: 0 5px 12px rgba(150, 120, 200, 0.20);
+    transition: 0.3s;
+}
+
+.liste a:hover {
+    background: #f8eafa;
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(170, 130, 220, 0.3);
+}
+
+.liste .active {
+    color: #a98aff;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -255,12 +288,12 @@ body {
 }
 </style>
 <body>
-    
-    <a href="competences.html" class="accueil">Competences</a>
-    <a href="realisations.html" class="accueil">Realisations</a>
-    <a href="contact.html" class="accueil">Contact</a>
-    <a href="my_work.html" class="accueil">Mon travail</a>
-    
+    <nav class="liste">
+    <a href="competences.html" class="accueil">♡ Competences</a>
+    <a href="realisations.html" class="accueil">♡ Realisations</a>
+    <a href="contact.html" class="accueil">♡ Contact</a>
+    <a href="my_work.html" class="accueil">♡ Projet</a>
+    </nav>
     <div class="presentation-box">
 
         
