@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Work</title>
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <title>Accueil</title>
 </head>
-<style>
-    body{
-            background-image: url(flower.jpg);
+<body>
+    <style>
+        body{
+            background-image:url(flower.jpg) ;
             background-repeat:no-repeat ;
             background-position: center;
             background-size: cover;
@@ -17,7 +17,23 @@
             min-height: 100vh;
             
         }
-     .menu {
+        h1{
+            font-style: italic;
+            color: rgb(17, 18, 18);
+            text-align: center;
+            animation: bb 0.7 1;
+        }
+        .cursor {
+            animation: blink 0.7s infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+        
+        .menu {
             width: 450px;
             margin: 40px auto;
             background-color: white;
@@ -45,9 +61,35 @@
             background-color:rgb(241, 189, 224);
             color: #fff;
         }
-       
+
         
-        .accueil {
+        footer {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background-color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            color: black;
+            font-size: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        #al{
+            position: fixed;
+            bottom: 15px;
+            left: 15px;
+            background-color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            color: black;
+            font-size: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            animation: REFRECHE 0.7 1;
+        }
+        #al:visited{
+            color: antiquewhite;
+        }
+         .accueil {
     display: flex;
     justify-content: center;
     gap: 20px;
@@ -64,17 +106,18 @@
   color:  rgb(179, 235, 228);
   background-color: #fff;
 }
-</style>
-<body>
+        
+    </style>
+
     <h1><span id="text" style="font-size: 100px; color:#e2c3ef;" ></span><span class="cursor" style="font-size: 100px; color: #f8c8dc;">|</span></h1>
-    
+    <a href="my.html" class="next">&gt;</a>
     <div class="menu">
-    <a href="projet1/index.html" >le premier</a>
-    <a href="projet2/index.html" >le deuxieme</a>
-    <a href="projet3/index.html" >le troisieme</a>
+    <a href="projet1/index.html">Pomodoro</a>
+    <a href="projet2/index.html.html">else Where</a>
+    <a href="projet3/index.html.html">Mood</a>
+
     </div>
-    <a href="index.html" class="accueil">⌂ Accueil</a>
-</body>
+   <a href="index.html" class="accueil">⌂ Accueil</a>
     <script>
         let text = "Mon projets!";
         let i = 0;
@@ -91,4 +134,5 @@
         document.getElementById("anne").innerHTML=new Date().getFullYear() 
         
     </script>
+</body>
 </html>
