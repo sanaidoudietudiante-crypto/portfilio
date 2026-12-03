@@ -8,40 +8,7 @@
 
 </head>
 <style>
-.liste {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    margin-bottom: 12px;
-    flex-wrap: wrap;
-}
-
-.liste a {
-    text-decoration: none;
-    color: #b99aff;
-    background: white;
-    border: 1px solid #d9c7ff;
-    border-radius: 20px;
-    padding: 17px 28px;
-    min-width: 195px;
-    text-align: center;
-    font-family: cursive;
-    font-size: 25px;
-    box-shadow: 0 5px 12px rgba(150, 120, 200, 0.20);
-    transition: 0.3s;
-}
-
-.liste a:hover {
-    background: #f8eafa;
-    transform: translateY(-4px);
-    box-shadow: 0 7px 15px rgba(170, 130, 220, 0.3);
-}
-
-.liste .active {
-    color: #a98aff;
-}
-
+/* GENERAL */
 * {
     margin: 0;
     padding: 0;
@@ -57,29 +24,65 @@ body {
     background-image: url(sns.jpg);
     min-height: 100vh;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    justify-content: flex-start;
     align-items: center;
-
-    background-repeat:no-repeat ;
+    background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
     margin: 0;
     font-family: Georgia, serif;
-    padding: 20px;
+    padding: 12px 20px 35px;
+}
+
+/* MENU HORIZONTAL AU-DESSUS DU CADRE */
+.menu {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin: 0 auto 12px;
+}
+
+.menu a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 195px;
+    padding: 14px 25px;
+    background: #fff;
+    border: 1px solid #d9caff;
+    border-radius: 20px;
+    box-shadow: 0 5px 13px rgba(105, 85, 160, 0.18);
+    color: #b69af4;
+    text-decoration: none;
+    font-family: 'Great Vibes', cursive;
+    font-size: 27px;
+    transition: 0.3s ease;
+}
+
+.menu a:hover {
+    background: #fbf5ff;
+    color: #e9a5d0;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(150, 120, 190, 0.25);
+}
+
+.menu a.active {
+    color: #a98af0;
 }
 
 
 /* PRESENTATION BOX */
 .presentation-box {
     position: relative;
-
-    width: 750px;
+    width: 910px;
     max-width: 100%;
-
     background: white;
-
-    padding: 50px 45px 35px;
+    padding: 35px 45px 35px;
 
     border-radius: 25px;
 
@@ -169,28 +172,40 @@ body {
 
 /* RESPONSIVE */
 @media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .menu {
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .menu a {
+        min-width: 0;
+        flex: 1 1 42%;
+        padding: 11px 8px;
+        font-size: 21px;
+    }
 
     .presentation-box {
-        padding: 35px 20px;
+        padding: 30px 20px;
     }
 
     .presentation-box h1 {
-        font-size: 30px;
+        font-size: 48px !important;
+        margin-bottom: 25px;
     }
 
     .photo {
-        width: 140px;
-        height: 140px;
+        width: 125px;
+        height: 125px;
     }
 
     .description {
         font-size: 16px;
         line-height: 1.6;
     }
-
-}
-        
-
 
     .photo-row {
     display: flex;
@@ -225,13 +240,14 @@ body {
 }
 </style>
 <body>
-    <nav class="liste">
-    <a href="competences.html" >♡ Competences</a>
-    <a href="realisations.html" >♡ Realisations</a>
-    <a href="my_work.html" >♡ Projet</a>
-    <a href="contact.html" >♡ Contact</a>
     
+    <nav class="menu">
+        <a href="page1.html" class="active">♥ Accueil</a>
+        <a href="apropos.html">♡ À propos</a>
+        <a href="projets.html">♡ Projets</a>
+        <a href="contact.html">♡ Contact</a>
     </nav>
+
     <div class="presentation-box">
 
         
