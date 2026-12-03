@@ -17,7 +17,7 @@
             min-height: 100vh;
             
         }
-     .liste {
+     .menu {
             width: 450px;
             margin: 40px auto;
             background-color: white;
@@ -26,7 +26,7 @@
             box-shadow: 0 4px 10px rgba(0,0,0,0.2);
         }
 
-        .liste a {
+        .menu a {
             display: block;
             padding: 25px;
             text-align: center;
@@ -37,11 +37,11 @@
             transition: 0.3s;
         }
 
-        .liste a:last-child {
+        .menu a:last-child {
             border-bottom: none;
         }
 
-        .liste a:hover {
+        .menu a:hover {
             background-color:rgb(241, 189, 224);
             color: #fff;
         }
@@ -66,13 +66,29 @@
 }
 </style>
 <body>
-    <center><h2 style="font-size: 100px; text-align: center; color:#e2c3ef; font-family:'Great Vibes',cursive;">Mon Travail</h2></center>
+    <h1><span id="text" style="font-size: 100px; color:#e2c3ef;" ></span><span class="cursor" style="font-size: 100px; color: #f8c8dc;">|</span></h1>
     
-    <div class="liste">
-    <h3><a href="projet1/index.html" >le premier</a></h3>
-    <h3><a href="projet2/index.html" >le deuxieme</a></h3>
-    <h3><a href="projet3/index.html" >le troisieme</a></h3>
+    <div class="menu">
+    <a href="projet1/index.html" >le premier</a>
+    <a href="projet2/index.html" >le deuxieme</a>
+    <a href="projet3/index.html" >le troisieme</a>
     </div>
-    <a href="page1.html" class="accueil">⌂ Accueil</a>
+    <a href="index.html" class="accueil">⌂ Accueil</a>
 </body>
+    <script>
+        let text = "Mon projets!";
+        let i = 0;
+
+        function typing() {
+            if (i < text.length) {
+                document.getElementById("text").innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typing, 100);
+            }
+        }
+
+        typing();
+        document.getElementById("anne").innerHTML=new Date().getFullYear() 
+        
+    </script>
 </html>
